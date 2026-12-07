@@ -1,0 +1,148 @@
+email: 25122123@siswa.um.edu.my
+affiliation: https://www.um.edu.my/
+profiles:
+  - label: Google Scholar
+    href: "https://scholar.google.com/citations?user=7STdgbgAAAAJ&hl=en"
+  - label: ORCID
+    href: https://orcid.org/0000-0002-7810-6687
+  - label: Web of Science
+    href: https://www.webofscience.com/wos/author/record/PXX-4075-2026
+  - label: Scopus
+    href: "https://www.scopus.com/authid/detail.uri?authorId=57577392500"
+
+en:
+  name: Zheng Lian
+  other_name: 廉政
+  other_lang: zh-CN
+  language_link: 中文
+  language_path: /zh/
+  navigation: Sections
+  skip: Skip to main content
+  role: PhD candidate, Faculty of Science
+  university: Universiti Malaya
+  intro: >-
+    I study cobalt-free, high-voltage LiNi<sub>0.5</sub>Mn<sub>1.5</sub>O<sub>4</sub> (LNMO)
+    spinel cathodes and how they behave against graphite in lithium-ion full cells. My work
+    spans powder synthesis, particle design, electrode engineering and failure analysis.
+  email_label: Email
+  chart:
+    title: LNMO first-charge profile
+    description: Schematic capacity–voltage curve showing a manganese step near 4.0 V and two nickel plateaus near 4.7 V.
+    voltage: Voltage vs Li/Li⁺ (V)
+    capacity: Specific capacity (mAh g⁻¹)
+    note: Schematic first-charge curve.
+  research:
+    label: Research
+    intro: >-
+      The 4.7 V plateau lets LNMO deliver high energy without cobalt. In practical full cells,
+      manganese dissolution, high-voltage electrolyte oxidation and the loss of cyclable lithium
+      limit its performance. I address these challenges through particle and electrode design.
+    phd: PhD project
+    title: >-
+      Particle and Electrode Engineering of High-Voltage LiNi<sub>0.5</sub>Mn<sub>1.5</sub>O<sub>4</sub>
+      Cathodes for High Volumetric Energy Density Lithium-Ion Batteries
+    supervisors: Supervised by Prof. Dr. Zurina binti Osman, Assoc. Prof. Dr. Woo Haw Jiunn and Dr. Mohd Zieauddin bin Kufian
+    topics:
+      - title: Particle design
+        text: Solid-state synthesis of single-crystal LNMO and blending with polycrystalline particles to increase electrode density.
+      - title: Conductive networks
+        text: Single-walled carbon nanotube networks for thick, high-loading cathodes.
+      - title: Full-cell failure
+        text: Mn migration and cyclable-lithium loss in LNMO‖graphite cells at 2–3 mAh cm<sup>−2</sup>.
+    earlier: Earlier work
+    earlier_topics:
+      - title: Interphase control
+        text: Regulating the LNMO cathode–electrolyte interphase and using Gd<sub>2</sub>O<sub>3</sub> coatings to suppress Mn dissolution in LiMn<sub>2</sub>O<sub>4</sub>.
+      - title: Spinel doping
+        text: Sm<sup>3+</sup>/Mo<sup>6+</sup> dual-cation doping and Sm<sub>2</sub>O<sub>3</sub> composites prepared by ultrasonic cavitation.
+      - title: Sodium-ion batteries
+        text: Hard-carbon anodes and electrolyte–interface materials.
+  publications:
+    label: Publications
+    snapshot: "Scopus, December 2026 · 4 articles · 61 citations · h-index 4"
+  education:
+    label: Education
+    entries:
+      - years: 2026–present
+        title: PhD candidate, Faculty of Science, Universiti Malaya
+        detail: Kuala Lumpur, Malaysia
+      - years: 2022–2023
+        title: Kunming University of Science and Technology
+        detail: Research affiliation for the 2022–2023 publications, Kunming, China
+    methods_label: Research methods
+    methods: Solid-state synthesis and calcination, planetary ball milling, XRD, SEM/EDS, XPS, coin- and full-cell assembly, galvanostatic cycling, CV, EIS, GITT and capacity-fade analysis.
+    languages_label: Languages
+    languages: Chinese (native), English (academic), Malay (learning).
+  contact:
+    label: Contact
+    intro: I welcome conversations about high-voltage cathodes and full-cell diagnostics.
+    department: Faculty of Science, Universiti Malaya
+    location: 50603 Kuala Lumpur, Malaysia
+    profiles: Academic profiles
+
+zh:
+  name: 廉政
+  other_name: Zheng Lian
+  other_lang: en
+  language_link: English
+  language_path: /
+  navigation: 栏目导航
+  skip: 跳至正文
+  role: 理学院博士研究生
+  university: 马来亚大学
+  intro: >-
+    我研究无钴高电压尖晶石正极 LiNi<sub>0.5</sub>Mn<sub>1.5</sub>O<sub>4</sub>（LNMO）
+    及其与石墨负极组成的锂离子全电池，工作覆盖粉体合成、颗粒设计、电极工程与失效分析。
+  email_label: 邮箱
+  chart:
+    title: LNMO 首次充电曲线
+    description: 电压随比容量变化的示意图，绘出约 4.0 V 的锰氧化还原台阶和约 4.7 V 的两个镍氧化还原平台。
+    voltage: 电压（V，相对于 Li/Li⁺）
+    capacity: 比容量（mAh g⁻¹）
+    note: 首次充电过程示意。
+  research:
+    label: 研究
+    intro: >-
+      LNMO 的 4.7 V 电压平台使其具备在无钴条件下实现较高能量密度的潜力。
+      在实用全电池中，锰溶出、高电压下的电解液氧化和可循环锂损失限制了它的表现。
+      我的工作从颗粒和电极层面研究如何缓解这些问题。
+    phd: 博士课题
+    title: 面向高体积能量密度锂离子电池的高电压 LiNi<sub>0.5</sub>Mn<sub>1.5</sub>O<sub>4</sub> 正极颗粒与电极工程
+    supervisors: 导师为 Prof. Dr. Zurina binti Osman、Assoc. Prof. Dr. Woo Haw Jiunn 和 Dr. Mohd Zieauddin bin Kufian
+    topics:
+      - title: 颗粒设计
+        text: 固相合成单晶 LNMO，并与多晶颗粒复配，以提高电极压实密度。
+      - title: 导电网络
+        text: 构建单壁碳纳米管（SWCNT）导电网络，用于高载量厚电极。
+      - title: 全电池失效
+        text: 研究 2–3 mAh cm<sup>−2</sup> 面容量下 LNMO‖石墨全电池中的锰迁移与可循环锂损失。
+    earlier: 早期工作
+    earlier_topics:
+      - title: 界面调控
+        text: 调控 LNMO 的正极电解质界面（CEI），以及用 Gd<sub>2</sub>O<sub>3</sub> 包覆抑制 LiMn<sub>2</sub>O<sub>4</sub> 中的锰溶出。
+      - title: 尖晶石掺杂
+        text: Sm<sup>3+</sup>/Mo<sup>6+</sup> 双阳离子掺杂，以及超声空化法制备 Sm<sub>2</sub>O<sub>3</sub> 复合材料。
+      - title: 钠离子电池
+        text: 硬碳负极及电解液界面材料。
+  publications:
+    label: 发表论文
+    snapshot: Scopus（2026 年 12 月） · 论文 4 篇 · 被引 61 次 · h 指数 4
+  education:
+    label: 教育与经历
+    entries:
+      - years: 2026 年至今
+        title: 博士研究生，马来亚大学理学院
+        detail: 马来西亚吉隆坡
+      - years: 2022–2023 年
+        title: 昆明理工大学
+        detail: 2022–2023 年论文的研究单位，中国昆明
+    methods_label: 研究方法
+    methods: 固相合成与煅烧、行星球磨、XRD、SEM/EDS、XPS、扣式及全电池组装、恒流充放电、CV、EIS、GITT 及容量衰减分析。
+    languages_label: 语言
+    languages: 中文（母语）、英语（学术）、马来语（学习中）。
+  contact:
+    label: 联系方式
+    intro: 欢迎就高电压正极与全电池诊断交流合作。
+    department: 马来亚大学理学院
+    location: 马来西亚吉隆坡 50603
+    profiles: 学术主页

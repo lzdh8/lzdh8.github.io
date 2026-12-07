@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="{{ page.lang }}">
+  <head>
+    {% include head.liquid %}
+    <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url | bust_file_cache }}">
+    <link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
+    <link rel="alternate" hreflang="zh-CN" href="{{ '/zh/' | absolute_url }}">
+  </head>
+  {% assign copy = site.data.homepage[page.locale] %}
+  <body class="profile-site">
+    <a class="profile-skip" href="#main">{{ copy.skip }}</a>
+    <header class="profile-header">
+      <div class="profile-wrap profile-header-inner">
+        <a class="profile-brand" href="{{ page.url | relative_url }}">{{ copy.name }}</a>
+        <nav class="profile-nav" aria-label="{{ copy.navigation }}">
+          <a href="#research">{{ copy.research.label }}</a>
+          <a href="#publications">{{ copy.publications.label }}</a>
+          <a href="#education">{{ copy.education.label }}</a>
+          <a href="#contact">{{ copy.contact.label }}</a>
+        </nav>
+        <a class="profile-language" href="{{ copy.language_path | relative_url }}" lang="{{ copy.other_lang }}" hreflang="{{ copy.other_lang }}">{{ copy.language_link }}</a>
+      </div>
+    </header>
+    <main id="main" class="profile-wrap">
+      {{ content }}
+    </main>
+    <footer class="profile-footer">
+      <div class="profile-wrap">
+        <span>© {{ site.time | date: '%Y' }} {{ copy.name }}</span>
+        <a href="https://github.com/alshedivat/al-folio">al-folio</a>
+      </div>
+    </footer>
+  </body>
+</html>

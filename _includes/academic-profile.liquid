@@ -1,0 +1,88 @@
+{% assign content_data = site.data.homepage %}
+{% assign copy = content_data[page.locale] %}
+<section class="profile-hero" aria-labelledby="profile-name">
+  <div class="profile-intro">
+    <h1 id="profile-name"><span>{{ copy.name }}</span><span class="profile-other-name" lang="{{ copy.other_lang }}">{{ copy.other_name }}</span></h1>
+    <div class="profile-affiliation">
+      <p>{{ copy.role }}</p>
+      <a href="{{ content_data.affiliation }}">{{ copy.university }}</a>
+    </div>
+    <p class="profile-intro-copy">{{ copy.intro }}</p>
+    <div class="profile-hero-links">
+      <a class="profile-button" href="#publications">{{ copy.publications.label }} <span aria-hidden="true">↓</span></a>
+      <a href="mailto:{{ content_data.email }}">{{ copy.email_label }}</a>
+    </div>
+  </div>
+  {% include lnmo-profile.liquid chart=copy.chart %}
+</section>
+
+<section id="research" class="profile-section" aria-labelledby="research-heading">
+  <div class="profile-section-heading">
+    <h2 id="research-heading">{{ copy.research.label }}</h2>
+    <p>{{ copy.research.intro }}</p>
+  </div>
+  <div class="profile-project">
+    <h3>{{ copy.research.phd }}</h3>
+    <p class="profile-project-title">{{ copy.research.title }}</p>
+    <p class="profile-supervisors">{{ copy.research.supervisors }}</p>
+    <dl class="profile-topics">
+      {% for topic in copy.research.topics %}
+        <div><dt>{{ topic.title }}</dt><dd>{{ topic.text }}</dd></div>
+      {% endfor %}
+    </dl>
+  </div>
+  <h3 class="profile-earlier">{{ copy.research.earlier }}</h3>
+  <dl class="profile-topics">
+    {% for topic in copy.research.earlier_topics %}
+      <div><dt>{{ topic.title }}</dt><dd>{{ topic.text }}</dd></div>
+    {% endfor %}
+  </dl>
+</section>
+
+<section id="publications" class="profile-section profile-publications publications" aria-labelledby="publications-heading">
+  <div class="profile-section-heading">
+    <h2 id="publications-heading">{{ copy.publications.label }}</h2>
+    <p>{{ copy.publications.snapshot }}</p>
+  </div>
+  {% bibliography %}
+</section>
+
+<section id="education" class="profile-section" aria-labelledby="education-heading">
+  <div class="profile-section-heading">
+    <h2 id="education-heading">{{ copy.education.label }}</h2>
+  </div>
+  <ol class="profile-timeline">
+    {% for entry in copy.education.entries %}
+      <li>
+        <span class="profile-years">{{ entry.years }}</span>
+        <div><h3>{{ entry.title }}</h3><p>{{ entry.detail }}</p></div>
+      </li>
+    {% endfor %}
+  </ol>
+  <dl class="profile-detail-list">
+    <div><dt>{{ copy.education.methods_label }}</dt><dd>{{ copy.education.methods }}</dd></div>
+    <div><dt>{{ copy.education.languages_label }}</dt><dd>{{ copy.education.languages }}</dd></div>
+  </dl>
+</section>
+
+<section id="contact" class="profile-section profile-contact" aria-labelledby="contact-heading">
+  <div class="profile-section-heading">
+    <h2 id="contact-heading">{{ copy.contact.label }}</h2>
+    <p>{{ copy.contact.intro }}</p>
+  </div>
+  <div class="profile-contact-content">
+    <address>
+      <a href="mailto:{{ content_data.email }}">{{ content_data.email }}</a><br>
+      {{ copy.contact.department }}<br>
+      {{ copy.contact.location }}
+    </address>
+    <div>
+      <h3>{{ copy.contact.profiles }}</h3>
+      <ul class="profile-external">
+        {% for item in content_data.profiles %}
+          <li><a href="{{ item.href | escape }}">{{ item.label }} <span aria-hidden="true">↗</span></a></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>

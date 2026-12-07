@@ -1,0 +1,52 @@
+name: Publish the academic homepage
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v6
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3.14'
+          bundler-cache: true
+      - name: Build and check the site
+        shell: pwsh
+        env:
+          JEKYLL_ENV: production
+        run: |
+          bundle exec jekyll build --trace
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          foreach ($route in '_site/index.html', '_site/zh/index.html') {
+            $pageHtml = Get-Content -LiteralPath $route -Raw
+            if ($pageHtml -notmatch 'class="profile-doi"' -or $pageHtml -notmatch 'id="research"') {
+              throw "Missing research content or DOI links in $route"
+            }
+          }
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

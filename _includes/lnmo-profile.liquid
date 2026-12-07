@@ -1,0 +1,30 @@
+{% assign diagram = include.chart %}
+<figure class="profile-figure">
+  <figcaption class="profile-figure-title">{{ diagram.title }}</figcaption>
+  <svg viewBox="0 0 439 227" role="img" aria-labelledby="lnmo-title lnmo-description">
+    <title id="lnmo-title">{{ diagram.title }}</title>
+    <desc id="lnmo-description">{{ diagram.description }}</desc>
+    <g class="profile-figure-grid">
+      <path d="M42 30H413 M42 78.5H413 M42 127H413 M42 175.5H413"/>
+    </g>
+    <path class="profile-figure-axis" d="M42 30V175.5H413"/>
+    <g text-anchor="end">
+      <text x="33" y="34">5.0</text><text x="33" y="82.5">4.5</text>
+      <text x="33" y="131">4.0</text><text x="33" y="179.5">3.5</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="42" y="195">0</text><text x="168" y="195">50</text>
+      <text x="294" y="195">100</text><text x="413" y="195">147</text>
+      <text x="228" y="220">{{ diagram.capacity }}</text>
+    </g>
+    <text x="42" y="17">{{ diagram.voltage }}</text>
+    <path class="profile-figure-curve" d="M42 170.7L47 141.6 52 129.9 57 127 64.7 124.1 69.8 107.6 74.8 73.7 79.9 63 92.5 60.1 143 59.1 198.5 58.6 213.6 57.2 223.7 54.7 243.9 53.8 319.6 53.3 365 52.8 380.2 49.4 390.3 43.6 397.9 34.9"/>
+    <path class="profile-figure-guide" d="M64.7 124.1H108 M144 59.1V82 M307 53.4V82"/>
+    <g class="profile-figure-label">
+      <text x="114" y="128">Mn³⁺/Mn⁴⁺ ≈4.0 V</text>
+      <text x="144" y="97" text-anchor="middle">Ni²⁺/Ni³⁺</text>
+      <text x="307" y="97" text-anchor="middle">Ni³⁺/Ni⁴⁺ ≈4.7 V</text>
+    </g>
+  </svg>
+  <div class="profile-figure-note">{{ diagram.note }}</div>
+</figure>

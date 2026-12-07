@@ -1,0 +1,23 @@
+{% assign first_author = entry.author_array | first %}
+<article id="{{ entry.key }}" class="profile-paper" lang="en">
+  <h3 class="profile-paper-title">{{ entry.title | escape }}</h3>
+  <p class="profile-authors">
+    {% for author in entry.author_array %}
+      {%- if site.scholar.last_name contains author.last and site.scholar.first_name contains author.first -%}
+        <strong>{{ author.first | escape }} {{ author.last | escape }}</strong>
+      {%- else -%}
+        {{ author.first | escape }} {{ author.last | escape }}
+      {%- endif -%}
+      {%- unless forloop.last -%}, {% endunless %}
+    {%- endfor %}
+  </p>
+  <div class="profile-paper-meta">
+    <p>
+      <cite>{{ entry.journal | escape }}</cite>{% if entry.volume %}, {{ entry.volume }}{% endif %}{% if entry.number %}({{ entry.number }}){% endif %}{% if entry.pages %}, {{ entry.pages | replace: '--', '–' }}{% endif %}
+    </p>
+    {% if site.scholar.last_name contains first_author.last and site.scholar.first_name contains first_author.first %}
+      <span class="profile-first-en">First author</span><span class="profile-first-zh" lang="zh-CN">第一作者</span>
+    {% endif %}
+    {% if entry.doi %}<a class="profile-doi" href="https://doi.org/{{ entry.doi }}" aria-label="DOI {{ entry.doi }}">DOI</a>{% endif %}
+  </div>
+</article>
