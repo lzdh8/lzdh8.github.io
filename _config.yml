@@ -15,6 +15,7 @@ exclude: ["Gemfile", "Gemfile.lock", "LICENSE-al-folio", "README.md", "vendor"]
 theme: al_folio_core
 plugins:
   - jekyll-cache-bust
+  - al_folio_core
   - jekyll/scholar
   - jekyll-sitemap
 
